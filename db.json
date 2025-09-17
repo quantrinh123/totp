@@ -1,0 +1,18 @@
+"2FA": {
+    "totpEnabled": true,
+    "forgeRockId": "abc12345"
+  },
+  "verifyTOTP": {
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR-TOTP"
+  },
+  "otpLogin": {
+    "sent": true,
+    "message": "OTP sent to mobile ****0496"
+  },
+  "regenerateOTP": {
+    "sent": true,
+    "message": "New OTP sent to mobile ****0496"
+  },
+  "verifyOTP": {
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR-SMS"
+  }
